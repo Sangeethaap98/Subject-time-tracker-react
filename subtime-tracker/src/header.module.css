@@ -1,0 +1,22 @@
+.title {
+    display: flex;           
+    align-items: center;     
+    justify-content: center; 
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 20px;
+    background-color: lightcyan;
+    width: 100%;
+    height: fit-content;
+    box-sizing: border-box;
+}
+
+.logo {
+    border-radius: 20px;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    position: absolute;
+    left: 50px;
+}
+
